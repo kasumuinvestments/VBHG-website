@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Nurse illustration</title>
+  <desc id="description">A friendly nurse wearing light-blue scrubs and holding a medical chart.</desc>
+  <circle cx="238" cy="180" r="152" fill="#D6EAF5"/>
+  <circle cx="238" cy="180" r="126" fill="#EAF5FA"/>
+  <path d="M75 310c17-44 66-70 163-70 97 0 146 26 163 70v28H75v-28Z" fill="#B7D7E8"/>
+  <path d="M182 207h112v76H182z" fill="#B87859"/>
+  <path d="M133 300c8-61 47-91 105-91s97 30 105 91l4 38H129l4-38Z" fill="#4A91BD"/>
+  <path d="m187 224 51 43 51-43 22 22-46 50h-54l-46-50 22-22Z" fill="#F8FCFE"/>
+  <path d="M228 266h22l12 72h-46l12-72Z" fill="#E0F0F7"/>
+  <path d="M163 105c0-49 31-78 76-78s76 29 76 78v68H163v-68Z" fill="#49352F"/>
+  <path d="M178 108c0-39 24-62 61-62s61 23 61 62v42c0 39-25 65-61 65s-61-26-61-65v-42Z" fill="#B87859"/>
+  <path d="M168 110c0-55 27-85 72-85 41 0 70 27 75 78-14-14-33-22-58-22-19 20-48 30-89 29Z" fill="#49352F"/>
+  <path d="M216 136h1m47 0h1" stroke="#382C2A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M222 164c11 10 25 10 36 0" stroke="#7D493C" stroke-width="5" stroke-linecap="round"/>
+  <path d="M182 103c-15-2-26 8-26 22s10 23 23 22m113-44c15-2 26 8 26 22s-10 23-23 22" stroke="#B87859" stroke-width="9"/>
+  <path d="M227 256v-27m22 27v-27" stroke="#4A91BD" stroke-width="5"/>
+  <path d="M248 226c2 22 16 31 16 48 0 19-12 30-26 30s-26-11-26-30" stroke="#244E68" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="238" cy="306" r="11" fill="#D5EBF6" stroke="#244E68" stroke-width="6"/>
+  <rect x="317" y="215" width="74" height="96" rx="9" fill="#FFF" stroke="#B7D7E8" stroke-width="5"/>
+  <rect x="337" y="207" width="34" height="17" rx="7" fill="#4A91BD"/>
+  <path d="M333 249h41m-41 19h41m-41 19h28" stroke="#A7CBDE" stroke-width="6" stroke-linecap="round"/>
+  <path d="M117 142h26m-13-13v26" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <circle cx="353" cy="111" r="10" fill="#91C2DD"/>
+</svg>
